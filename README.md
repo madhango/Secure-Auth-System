@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Secure Full-Stack Authentication System 🔐
 A full-stack authentication system built using the MERN stack with JWT authentication and Role-Based Access Control (RBAC).
 🚀 Tech Stack
@@ -47,3 +48,6 @@ Deployment (Render + Vercel)
 👨‍💻 Author
 Madhan Gowda M B
 Computer Science & Engineering Student
+=======
+
+>>>>>>> 7e412cab95747ce7794c3f5f9d4226b6588b8e69
