@@ -1,53 +1,106 @@
-<<<<<<< HEAD
-Secure Full-Stack Authentication System 🔐
-A full-stack authentication system built using the MERN stack with JWT authentication and Role-Based Access Control (RBAC).
-🚀 Tech Stack
-React.js (Frontend)
-Node.js
-Express.js
-MongoDB Atlas
-JWT (JSON Web Tokens)
-bcrypt (Password hashing)
-Role-Based Access Control (RBAC)
-✨ Features
-User Registration
-User Login
-Password Hashing using bcrypt
-JWT Authentication
-Protected Routes
-Role-Based Authorization (Admin / User)
-CORS Configuration
-Full Frontend + Backend Integration
-📂 Project Structure
-SecureAuth-System
-│
-├── auth-backend
-└── auth-frontend
-⚙️ How to Run Locally
-Backend
-Copy code
+# 🔐 Secure Authentication System
 
-cd auth-backend
-npm install
-node server.js
-Frontend
-Copy code
+A full-stack Secure Authentication System built using:
 
-cd auth-frontend
-npm install
-npm start
-🔐 Role-Based Access
-Normal users can access dashboard
-Admin users can access admin routes
-Unauthorized access is blocked
-📌 Future Improvements
-Token expiration handling
-Refresh token implementation
-Forgot password feature
-Deployment (Render + Vercel)
-👨‍💻 Author
+- Node.js
+- Express.js
+- MongoDB Atlas
+- React.js
+- JWT (JSON Web Token)
+- bcrypt (Password Hashing)
+
+---
+
+## 🚀 Features
+
+✅ User Registration  
+✅ User Login  
+✅ JWT Authentication  
+✅ Password Hashing using bcrypt  
+✅ Role-Based Access Control (RBAC)  
+   - Admin Access  
+   - Normal User Access  
+✅ Protected Routes  
+✅ MongoDB Atlas Integration  
+
+---
+
+## 🛠 Tech Stack
+
+### Backend
+- Node.js
+- Express.js
+- MongoDB
+- JWT
+- bcrypt
+
+### Frontend
+- React.js
+- Axios
+
+---
+
+## 📂 Project Structure
+
+SecureAuth-System  
+│  
+├── auth-backend  
+│   ├── config  
+│   ├── controllers  
+│   ├── middleware  
+│   ├── models  
+│   ├── routes  
+│  
+├── auth-frontend  
+
+---
+
+## ⚙️ How to Run Locally
+
+### 1️⃣ Backend
+
+cd auth-backend npm install npm start
+
+Server runs on:---
+
+http://localhost:5000
+
+
+### 2️⃣ Frontend
+
+cd auth-frontend npm install npm start
+
+Frontend runs on:---
+
+http://localhost:3000
+
+---
+
+## 🔐 Role-Based Access
+
+- Users can register as normal user
+- Admin users can access protected admin routes
+- Unauthorized access is blocked
+
+---
+
+## 🌍 Deployment (Optional)
+
+Backend: Render  
+Frontend: Vercel  
+
+---
+
+## 📌 Future Improvements
+
+- Token Expiration Handling  
+- Refresh Token Implementation  
+- Forgot Password Feature  
+- Email Verification  
+
+---
+
+## 👨‍💻 Author
+
 Madhan Gowda M B
 Computer Science & Engineering Student
-=======
-
->>>>>>> 7e412cab95747ce7794c3f5f9d4226b6588b8e69
